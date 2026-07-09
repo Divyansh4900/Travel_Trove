@@ -6,7 +6,7 @@
 
 ### _Discover. Explore. Book your next adventure._
 
-A modern **full-stack MERN** travel booking platform where users can explore tours, read & write reviews, and book their dream trips — all with secure authentication and a beautiful, responsive interface.
+A modern **full-stack MERN** travel booking platform where users can explore tours, read & write reviews, and book their dream trips — all with secure authentication and a beautiful, responsive interfaces.
 
 <br />
 
